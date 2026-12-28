@@ -8,10 +8,10 @@ Boom: "[正规子群](https://ctftime.org/team/365958)"  achieved 10th place in 
 
 Boom: 以 [正规子群](https://ctftime.org/team/365958) 的身份 (单挑/solo) 参与 [阿里 CTF (线上赛)](https://www.aliyunctf.com/leaderboard) 获得 🥉[季军](https://xz.aliyun.com/news/91567)
 
-<div style="display: flex; gap: 10px;">
+<!-- <div style="display: flex; gap: 10px;">
   <img height="260" src="https://github.com/user-attachments/assets/961e3bec-f573-4416-a400-6166a3773920" />
   <img height="260" src="https://github.com/user-attachments/assets/9594c915-590f-49ef-90b6-7056f145bbcd" />
-</div>
+</div> -->
 
 What interests me: [my-stars](https://n-wn.github.io/my-stars/)
 
@@ -34,7 +34,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-### 💼 Experiences  
+<!-- ### 💼 Experiences  
 
 > Intern or past or now
 
@@ -42,7 +42,7 @@ Here are some ideas to get you started:
 - **Cryptography Development** @[上海期智研究院](https://sqz.ac.cn/) `远程`  
 - **Software Developer Engineer** @[北京大学长沙研究院](https://icode.pku.edu.cn/) `长沙`  
 - **Security Engineer** @[长亭科技](https://www.chaitin.cn/) `北京`
-- **Intern at the Technology Center** @[货拉拉](https://www.huolala.cn/) `北京`
+- **Intern at the Technology Center** @[货拉拉](https://www.huolala.cn/) `北京` -->
 
 ### 🛠 Projects & Contributions 
 
